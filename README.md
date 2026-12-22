@@ -1,1 +1,0 @@
-# Applied-Algorithmic-Problem-Solving
